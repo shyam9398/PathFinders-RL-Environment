@@ -1,0 +1,54 @@
+OUTPUT:
+{
+  "final_status": "🚑 Ambulance Cleared Successfully",
+  "flow": [
+    {
+      "step": 1,
+      "mode": "Traffic Optimization",
+      "action": "EW",
+      "distance": 9,
+      "message": "Managing normal traffic flow",
+      "reward": -17
+    },
+    {
+      "step": 2,
+      "mode": "Traffic Optimization",
+      "action": "EW",
+      "distance": 8,
+      "message": "Managing normal traffic flow",
+      "reward": -18
+    },
+    {
+      "step": 3,
+      "mode": "Traffic Optimization",
+      "action": "NS",
+      "distance": 7,
+      "message": "Managing normal traffic flow",
+      "reward": -19
+    },
+    {
+      "step": 4,
+      "mode": "Preparing for Ambulance",
+      "action": "NS",
+      "distance": 6,
+      "message": "Gradually prioritizing ambulance direction",
+      "reward": -23
+    },
+    {
+      "step": 5,
+      "mode": "Geofence Entered → ALERT",
+      "action": "ALERT",
+      "distance": 5,
+      "message": "🚨 Alert sent to traffic police and public",
+      "reward": 7
+    },
+    {
+      "step": 6,
+      "mode": "Clearing Ambulance",
+      "action": "NS",
+      "distance": 4,
+      "message": "Providing green signal",
+      "reward": 84
+    }
+  ]
+}
